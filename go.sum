@@ -1,10 +1,10 @@
-github.com/fealsamh/go-utils v0.2.2 h1:wNOgxH82GpdN2ux8d5Y6mYo3HfAPhCKVEC4dkrpHfj4=
-github.com/fealsamh/go-utils v0.2.2/go.mod h1:WqimPAeDFPtSAP8ONqfCM7xkbraaswFcY8aCNDTLoSM=
-github.com/phomola/gomisc v0.1.17 h1:lyINz+xkU7p9w95TFjTU40ofYsaysXWXU2WRDc71de8=
-github.com/phomola/gomisc v0.1.17/go.mod h1:UyZU1o9DJnY0XJPpID/lAfMyCDcChlWE8eO7AKw4QHs=
+github.com/fealsamh/go-utils v0.2.5 h1:DA/pZUKoCTvef4I97ZXuXPzfIqHsDFFSpZe5gbXov7Y=
+github.com/fealsamh/go-utils v0.2.5/go.mod h1:3GSTNVWkoV30ERv61cQjf0Cb80tbaj8Vg8uY2ah1PsQ=
+github.com/phomola/gomisc v0.1.19 h1:ZUahzdHzoP+ki7NpTH6I8ykr8EquMShw344m8LSMYDE=
+github.com/phomola/gomisc v0.1.19/go.mod h1:lQMbO3ujzJ3/gS0upIx6UOGdkY0pHYCFNThP4dpI/3o=
 github.com/phomola/textkit v0.1.11 h1:7ywXbFdHozs64LOH0uOX/4awWilMUvt5/wfI7Jx2Thk=
 github.com/phomola/textkit v0.1.11/go.mod h1:Ieei25eR9DMeef64cqe/1uZ8I56dSOsLwuy7r4eEViQ=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
-go.yaml.in/yaml/v3 v3.0.5 h1:N6y/pJk8buWs9NY5ERU2HSMfm+IuD/OtfdAnq6kESPw=
-go.yaml.in/yaml/v3 v3.0.5/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
+go.yaml.in/yaml/v3 v3.0.6 h1:zcDfvjXEqTQmpjniUBLc91xYJMB2c4QOFxEF/LCEckM=
+go.yaml.in/yaml/v3 v3.0.6/go.mod h1:HVTZu1O7/Vkt2N+BFy8Zza+lnLsABggaTM2ZpNIGuKg=
